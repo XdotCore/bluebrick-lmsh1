@@ -3,8 +3,13 @@ name = "bluebrick-lmsh1-library"
 version = "0.1.0"
 edition = "2024"
 
+[package.metadata.bbb-gen]
+bb = "../bb-bindings"
+rust = "../rust-bindings"
+
 [dependencies]
 bluebrick = { path = "../../loader/rust-bindings" }
+bluebrick-lmsh1 = { path = "../rust-bindings" }
 msgbox = "0.7.0"
 
 [lib]
