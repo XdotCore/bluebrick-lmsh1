@@ -4,3 +4,6 @@
 
 # generated
 /rust-bindings
+
+# Editors
+.vscode/

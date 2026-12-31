@@ -1,10 +1,7 @@
-use bluebrick::{
-    bluebrick_library,
-    imgui::Ui,
-    log,
-    logger::Logger,
-    subbrick::{Library, SubBrick},
-};
+use bluebrick::{bluebrick_library, log};
+use bluebrick::imgui::Ui;
+use bluebrick::subbrick::{Library, SubBrick};
+use bluebrick::logger::{HasLogger};
 
 #[bluebrick_library("Lego Marvel Superheroes", "X.Core")]
 struct LMSH1;
@@ -19,16 +16,16 @@ impl SubBrick for LMSH1 {
     }
 
     fn init(&mut self) {
-        log!(Self::logger(), "Hello LMSH1!");
+        log!("Hello LMSH1!");
     }
 
     fn enable(&mut self) -> bool {
-        log!(Self::logger(), "enabled");
+        log!("enabled");
         true
     }
 
     fn disable(&mut self) -> bool {
-        log!(Self::logger(), "disabled");
+        log!("disabled");
         true
     }
 

@@ -1,7 +1,7 @@
 mod Lego::GUI
 
 class FlowPageHandler2 {
-    implements = [
-        GUI2PageHandler
+    bases [
+        0x0 = GUI2PageHandler {}
     ]   
 }

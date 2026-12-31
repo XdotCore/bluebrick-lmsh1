@@ -8,7 +8,7 @@ bb = "../bb-bindings"
 rust = "../rust-bindings"
 
 [dependencies]
-bluebrick = { path = "../../loader/rust-bindings" }
+bluebrick = { path = "../../BlueBrick/api/mod/rust/bindings" }
 bluebrick-lmsh1 = { path = "../rust-bindings" }
 msgbox = "0.7.0"
 

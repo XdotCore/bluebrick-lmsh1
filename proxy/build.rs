@@ -2,7 +2,7 @@ use std::env;
 
 fn main() {
     let lib_dir = env::var("CARGO_MANIFEST_DIR").unwrap();
-    let target_dir = format!("{}/../../..", env::var("OUT_DIR").unwrap()); // hacky but works
+    let target_dir = format!("{}/../../../..", env::var("OUT_DIR").unwrap()); // hacky but works
 
     match std::env::var("CARGO_CFG_TARGET_FAMILY") {
         Ok(family) => {

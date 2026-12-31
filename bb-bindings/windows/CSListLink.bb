@@ -1,10 +1,11 @@
 mod Lego
 
 class CSListLink<T> {
-    fields = [
+    size = 0x8
+    fields [
         0x0 = next: ptr T,
     ]
-    implements = [
-        NuEListNode<T>
+    bases [
+        0x0 = NuEListNode<T> {},
     ]
 }
