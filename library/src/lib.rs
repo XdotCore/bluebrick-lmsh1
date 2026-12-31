@@ -1,5 +1,5 @@
 use bluebrick::{bluebrick_library, log};
-use bluebrick::imgui::Ui;
+use bluebrick::dear_imgui_rs::Ui;
 use bluebrick::subbrick::{Library, SubBrick};
 use bluebrick::logger::{HasLogger};
 
